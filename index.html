@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Love Story Game 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 💖 INTRO -->
+<div id="introScreen">
+  <h1>💖 Creé esto para ti…</h1>
+  <p>Porque te amo ❤️</p>
+  <button onclick="startGame()">Empezar</button>
+</div>
+
+<!-- 🎮 NIVEL 1 -->
+<section id="s1" class="scene">
+  <h1>🏰 Disney</h1>
+  <div id="topMsg" class="topMsg"></div>
+  <canvas id="g1"></canvas>
+  <div class="loveMsg">💖 Te amo más de lo que puedo explicar</div>
+  <button onclick="next(2)">Continuar</button>
+</section>
+
+<!-- 🚢 NIVEL 2 -->
+<section id="s2" class="scene">
+  <h1>🚢 Crucero</h1>
+  <div id="topMsg" class="topMsg"></div>
+  <canvas id="g2"></canvas>
+  <div class="loveMsg">💖 Contigo todo es mejor</div>
+  <button onclick="next(3)">Continuar</button>
+</section>
+
+<!-- 🎮 NIVEL 3 -->
+<section id="s3" class="scene">
+  <h1>🎮 Mundo mágico</h1>
+  <div id="topMsg" class="topMsg"></div>
+  <canvas id="g3"></canvas>
+  <div class="loveMsg">💖 No es el juego… eres tú</div>
+  <button onclick="next(4)">Carta</button>
+</section>
+
+<!-- 💌 CARTA -->
+<section id="s4" class="scene">
+  <h1>💌 7 meses contigo</h1>
+  <p id="text"></p>
+  <button onclick="next(5)">Final</button>
+</section>
+
+<!-- 💍 FINAL -->
+<section id="s5" class="scene">
+  <h1>💍 Propuesta</h1>
+
+  <p>Después de todo lo que vivimos… ❤️</p>
+
+  <p id="finalMsg"></p>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

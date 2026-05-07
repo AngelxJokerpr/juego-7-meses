@@ -1,0 +1,70 @@
+html,body{
+  margin:0;
+  padding:0;
+  height:100%;
+  overflow:hidden;
+  font-family:Arial;
+  background:black;
+  color:white;
+}
+
+/* INTRO */
+#introScreen{
+  position:fixed;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#000,#111);
+}
+
+/* BOTONES */
+button{
+  padding:12px 18px;
+  border:none;
+  border-radius:10px;
+  background:#ff4e50;
+  color:white;
+  font-size:16px;
+  margin-top:10px;
+}
+
+/* ESCENAS */
+.scene{
+  display:none;
+  position:fixed;
+  inset:0;
+  width:100vw;
+  height:100vh;
+  background:linear-gradient(135deg,#ff4e50,#fc913a,#f9d423);
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.scene.active{
+  display:flex;
+}
+
+/* CANVAS */
+canvas{
+  width:90vw;
+  max-width:900px;
+  height:60vh;
+  background:#87ceeb;
+  border-radius:15px;
+}
+
+/* MENSAJES */
+.topMsg{
+  font-size:18px;
+  margin-bottom:10px;
+  text-shadow:0 0 10px pink;
+}
+
+.loveMsg{
+  margin-top:10px;
+  text-shadow:0 0 10px pink;
+}
